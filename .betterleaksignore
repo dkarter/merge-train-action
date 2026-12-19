@@ -1,0 +1,3 @@
+# Value fingerprints (sha256) of strings that betterleaks reports but that are not secrets.
+# The word "password" in bundled dependency code in dist/index.js.map.
+5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8

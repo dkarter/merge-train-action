@@ -345,7 +345,7 @@ This set enforces linting, formatting, tests, action bundle validation, and ligh
 Security gate details:
 
 - `bun run audit` executes `npm audit --audit-level=critical` (CI-friendly dependency gate).
-- `security` job also runs gitleaks to detect committed secrets.
+- `security` job also runs betterleaks (`bun run secrets:scan`) to detect committed secrets.
 
 ## Local Development
 
@@ -362,10 +362,10 @@ mise install
 bun install
 ```
 
-`mise` postinstall runs `lefthook install`, so git hooks are installed automatically when tool setup runs. If you need to reinstall hooks manually, run:
+`mise` postinstall runs `hk install --mise`, so git hooks are installed automatically when tool setup runs. If you need to reinstall hooks manually, run:
 
 ```bash
-lefthook install
+hk install --mise
 ```
 
 Run local checks:

@@ -4,7 +4,7 @@ Thanks for contributing to `merge-train-action`.
 
 ## Prerequisites
 
-- Node.js 24, lefthook, and gitleaks (configured via `mise.toml`)
+- Node.js 24, hk, betterleaks, and arbitre (configured via `mise.toml`)
 - Bun
 
 ## Setup
@@ -14,7 +14,7 @@ mise install
 bun install
 ```
 
-`mise` postinstall runs `lefthook install`, so git hooks are installed as part of tool setup. If hooks are missing, run `lefthook install` manually.
+`mise` postinstall runs `hk install --mise`, so git hooks are installed as part of tool setup. If hooks are missing, run `hk install --mise` manually.
 
 ## Development Checks
 
@@ -67,7 +67,7 @@ Node runtime caveat: contributors use Bun-first commands for development (`bun r
 - Use the PR template checklist and complete the author items before requesting review.
 - Reviewers should explicitly confirm the quality/security checklist in the PR:
   - required CI checks pass (`lint`, `format`, `test`, `build-dist`, `security`)
-  - security scan is clean (`bun run audit` and `bun run secrets:scan` / CI gitleaks job)
+  - security scan is clean (`bun run audit` and `bun run secrets:scan` / CI betterleaks step)
   - `dist` validation gate passes (`bun run package` + `bun run dist:check`)
 
 ## Agent Branch Commits

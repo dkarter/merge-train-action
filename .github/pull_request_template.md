@@ -20,6 +20,6 @@ Describe what changed and why.
 ## Reviewer Confirmation
 
 - [ ] Required CI checks passed (`lint`, `format`, `test`, `build-dist`, `security`)
-- [ ] Security checks reviewed (`bun run audit` + gitleaks)
+- [ ] Security checks reviewed (`bun run audit` + betterleaks)
 - [ ] `dist` validation gate is green (`bun run package` + `bun run dist:check`)
 - [ ] Change is safe to merge under branch protection rules
